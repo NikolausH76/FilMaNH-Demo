@@ -1,0 +1,1 @@
+import{t as e}from"./DK3Fl9T5.js";import{i as t}from"./CWtvOgqg.js";var n=e({save:()=>i});async function r(e={}){return typeof e==`object`&&Object.freeze(e),await t(`plugin:dialog|open`,{options:e})}async function i(e={}){return typeof e==`object`&&Object.freeze(e),await t(`plugin:dialog|save`,{options:e})}export{r as n,i as r,n as t};
