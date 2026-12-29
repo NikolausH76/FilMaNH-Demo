@@ -1,1 +1,0 @@
-import{Ao as e,ko as t,vi as n}from"./B50AEs5g.js";var r=`https://ko-fi.com/filmanh`,i=()=>n(r).catch(()=>void window.open(r,`_blank`)),a=`filmanh.erststart`,o=`filmanh.kaffee`;function s(n){let r=Number(t(a));return r||(r=n,e(a,String(n))),r}var c=3e5;function l(e=Date.now()){return t(o)?null:Math.max(c-(e-s(e)),6e4)}var u=()=>e(o,`1`);export{u as n,i as r,l as t};
