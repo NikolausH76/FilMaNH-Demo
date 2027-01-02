@@ -1,0 +1,1 @@
+import{dt as e}from"./CNhwwl9o.js";import{Cs as t,a as n,w as r}from"./B2yNi13q.js";var i=e({own:[]});async function a(){i.own=await t.camerasOwn().catch(()=>i.own)}var o=()=>n.printers.filter(r).length+i.own.length;export{i as n,a as r,o as t};

@@ -1,1 +1,0 @@
-import"../chunks/xihTtKlq.js";import"../chunks/BF3fo3_n.js";import"../chunks/CNhwwl9o.js";import{t as e}from"../chunks/COiZ2_W8.js";function t(t){e(t,{group:`offers`})}export{t as component};
